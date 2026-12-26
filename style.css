@@ -110,3 +110,30 @@ h3 {
     font-size: 3rem;
   }
 }
+
+figure {
+  margin-bottom: 1.5rem;
+}
+
+figcaption {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+.card a {
+  margin-top: 0.5rem;
+}
+
+.card p:nth-of-type(2) {
+  color: var(--muted);
+}
